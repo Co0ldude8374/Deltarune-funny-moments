@@ -1,0 +1,20 @@
+body {
+    background-color: rgb(255, 0, 0);
+    
+    }
+
+img {
+    border-radius: 50%;
+    width: 60%;
+    height: 60%;
+    border-width: 1px;
+    border-style: solid;
+    border-color: black;
+    display: block;
+    margin-left: 25%;
+    margin-right: 25%; 
+}
+
+#header {
+    background-color: rgb(red, green, blue);
+}
